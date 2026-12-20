@@ -1,191 +1,270 @@
 
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#541827">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#3b1018">
 <title>فال حافظ | جامعه اسلامی دانشجویان دانشگاه شهرکرد</title>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--wine:#541827;--gold:#c19a5b;--cream:#fbf3e2;--ink:#39252a}
+:root{--wine:#3b1018;--wine2:#641d2b;--red:#8f2638;--gold:#c79b52;--gold2:#e7c987;--cream:#f7efdf;--paper:#fffaf0;--ink:#38252a;--muted:#806b65;--green:#344c3a}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;min-height:100vh;color:var(--ink);font-family:Vazirmatn,sans-serif;background:radial-gradient(ellipse at 15% 15%,#fff9e9,transparent 34%),radial-gradient(ellipse at 90% 80%,#d9bd91,transparent 38%),linear-gradient(135deg,#f5e9d1,#e8d3b0);overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.17;background-image:radial-gradient(#9b713d .8px,transparent .8px);background-size:19px 19px}
-.ornament{position:fixed;z-index:0;pointer-events:none;color:#a77d42;opacity:.13;font-family:Amiri;font-size:220px}
-.ornament.a{top:4%;right:-55px}.ornament.b{bottom:0;left:-65px}
-header,.hero,main,footer{position:relative;z-index:1}
-header{text-align:center;padding:23px 14px 0;color:var(--wine);font-size:13px;font-weight:700}
-header .mark{display:block;color:var(--gold);font:24px Amiri;margin-top:5px}
-.hero{text-align:center;padding:23px 16px 22px}
-.eyebrow{color:#8c704b;font-size:12px}
-h1{font:700 clamp(43px,10vw,68px) Amiri,serif;color:var(--wine);margin:2px 0}
-.subtitle{margin:4px 0;color:#826a50;font-size:14px}
-.book-stage{height:270px;max-width:390px;margin:20px auto 15px;display:grid;place-items:center;perspective:1200px;position:relative}
-.book{width:190px;height:242px;position:relative;transform-style:preserve-3d;filter:drop-shadow(0 17px 17px #4c182b35);transition:transform .7s}
-.book-cover{position:absolute;inset:0;border-radius:8px 14px 14px 8px;background:linear-gradient(115deg,#3e101e,#76263a 55%,#4b1424);border:3px solid #c6a46b;outline:1px solid #6b3b32;outline-offset:-10px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#f2dcae;backface-visibility:hidden;transform-origin:right center;z-index:4;box-shadow:inset 8px 0 12px #21091270}
-.book-cover:before,.book-cover:after{content:"❦";position:absolute;color:#d5b779;font:26px Amiri}
-.book-cover:before{top:17px}.book-cover:after{bottom:17px}
-.cover-title{font:700 34px Amiri;margin-top:7px}
-.cover-small{font-size:10px;color:#e5cf9e;margin-top:9px}
-.cover-seal{width:65px;height:65px;border:1px solid #d8b978;border-radius:50%;display:grid;place-items:center;font:35px Amiri;margin:10px 0}
-.book-pages{position:absolute;inset:5px 7px 5px 12px;background:repeating-linear-gradient(90deg,#e8d8b7 0 2px,#fff7e5 2px 5px);border-radius:3px 8px 8px 3px;box-shadow:inset 4px 0 7px #6d4a2a50}
-.book-spine{position:absolute;top:0;bottom:0;right:0;width:13px;background:linear-gradient(90deg,#290c16,#9a4a50,#3b101d);z-index:5;border-radius:0 7px 7px 0}
-.book.opening .book-cover{animation:openCover 1.25s cubic-bezier(.2,.7,.2,1) forwards}
-.book.opening{transform:translateY(3px) scale(1.04)}
-@keyframes openCover{0%{transform:rotateY(0)}65%{transform:rotateY(-145deg)}100%{transform:rotateY(-158deg)}}
-.spark{position:absolute;color:#b68a45;font-size:19px;animation:twinkle 2.2s infinite}
-.spark.s1{top:24px;left:24px}.spark.s2{right:20px;bottom:28px;animation-delay:.7s}.spark.s3{right:40px;top:38px;animation-delay:1.2s}
-@keyframes twinkle{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:1;transform:scale(1.25)}}
-.hint{font-size:13px;color:#846b4c;margin:4px 0 17px}
-.primary{border:1px solid #e5c98f;border-radius:50px;padding:13px 30px;color:#fff4dc;background:linear-gradient(135deg,#812c40,#4d1424);font:700 16px Vazirmatn;box-shadow:0 5px 0 #36101b,0 12px 25px #54182730;cursor:pointer;transition:.2s}
-.primary:hover{transform:translateY(-2px)}
-.primary:disabled{opacity:.7;cursor:wait}
-main{max-width:820px;margin:0 auto;padding:0 15px 30px}
-.result{display:none;margin:12px auto 0;transform-origin:top center}
-.result.show{display:block;animation:reveal .8s both}
-@keyframes reveal{from{opacity:0;transform:perspective(900px) rotateX(-12deg) translateY(20px)}to{opacity:1;transform:none}}
-.paper{position:relative;background:linear-gradient(135deg,#fffdf5,#fbf1dc);border:1px solid #d6bd8d;border-radius:20px;padding:25px 20px;box-shadow:0 18px 45px #4b1a2920;overflow:hidden}
-.paper:before{content:"";position:absolute;inset:8px;border:1px solid #e6d6b7;border-radius:14px;pointer-events:none}
-.paper-head{text-align:center;color:#9b7949;font-size:12px}
-.poem-title{text-align:center;font:700 29px Amiri;color:var(--wine);margin:8px 0 17px}
-.poem{font:22px/2.15 Amiri,serif;text-align:center}
-.couplet{padding:11px 4px;border-bottom:1px solid #eadfc9}
-.couplet:last-child{border:0}
-.selected{background:#f5ead2;border:1px solid #e3d0a8;border-radius:12px;margin:8px 0;padding:12px}
-.interpret{background:linear-gradient(135deg,#6b2033,#451321);color:#fff3df;border-radius:16px;padding:19px;margin-top:19px}
-.interpret h3,.advice h3{font:700 17px Amiri;color:#e8c987;margin:0 0 7px}
-.interpret p,.advice p{font-size:14px;line-height:2.1;margin:0}
-.advice{background:#f1e4c8;border:1px solid #ddc79d;border-radius:16px;padding:18px;margin-top:12px}
-.advice h3{color:var(--wine)}
-.actions{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;margin-top:18px}
-.soft{border:1px solid #cfb787;border-radius:30px;background:#fff9ec;color:var(--wine);padding:9px 15px;font:600 13px Vazirmatn;cursor:pointer}
-.soft:hover{background:#f2e4c6}
-.saved{max-width:820px;margin:20px auto 0;padding:0 15px;position:relative;z-index:1}
-.saved-toggle{display:flex;justify-content:space-between;align-items:center;color:var(--wine);font-size:13px}
-.saved-toggle button{border:1px solid #d3bd91;border-radius:30px;padding:8px 13px;background:#fff8e9;color:var(--wine);font:600 12px Vazirmatn}
-.saved-list{display:none;background:#fffaf0;border:1px solid #ddc99f;border-radius:14px;padding:12px;margin-top:10px}
-.saved-list.open{display:block}
-.saved-item{display:flex;justify-content:space-between;gap:10px;padding:9px;border-bottom:1px solid #eee2cb;font-size:13px}
-.saved-item:last-child{border:0}
-.saved-item button{border:0;background:none;color:var(--wine);font:inherit}
-footer{text-align:center;color:#6c3b3e;font-size:12px;padding:26px 12px 35px;line-height:2}
-footer a{display:inline-block;text-decoration:none;color:var(--wine);background:#fff8e9;border:1px solid #d5bf94;border-radius:25px;padding:6px 13px;margin:5px}
-.toast{position:fixed;z-index:9;bottom:18px;left:50%;transform:translate(-50%,20px);opacity:0;background:#3e101e;color:white;padding:10px 18px;border-radius:30px;font-size:13px;transition:.25s;white-space:nowrap}
-.toast.show{opacity:1;transform:translate(-50%,0)}
-.loading-text{height:20px;color:#98784e;font-size:12px;margin-top:14px}
-@media(max-width:480px){.book-stage{height:250px}.book{transform:scale(.92)}.paper{padding:22px 15px}.poem{font-size:20px}.poem-title{font-size:26px}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:Vazirmatn,Tahoma,sans-serif;background:radial-gradient(ellipse at 50% 0%,#fff9eb 0,#ead9bd 55%,#d9c29d 100%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#9b7540 .7px,transparent .7px);background-size:13px 13px;z-index:-1}
+.page{width:min(100% - 28px,850px);margin:0 auto;padding:22px 0 30px}
+.topline{display:flex;justify-content:center;align-items:center;gap:10px;color:#76513a;font-size:12px;font-weight:700;letter-spacing:.1px}
+.topline:before,.topline:after{content:"";height:1px;width:42px;background:linear-gradient(90deg,transparent,var(--gold))}
+.topline:after{transform:scaleX(-1)}
+.hero{position:relative;margin:18px auto 22px;padding:27px 22px 24px;border:1px solid rgba(173,129,61,.55);border-radius:28px;background:linear-gradient(145deg,rgba(255,250,239,.96),rgba(239,222,190,.94));box-shadow:0 18px 50px #59351b20,inset 0 0 0 5px #fff8e7,inset 0 0 0 6px #c9a66a;overflow:hidden;text-align:center}
+.hero:before,.hero:after{content:"✥";position:absolute;color:#b68b4b;font-size:26px;opacity:.7}
+.hero:before{top:17px;right:20px}.hero:after{bottom:17px;left:20px}
+.corner{position:absolute;color:#b78e50;font-size:24px;opacity:.75}
+.c1{top:14px;left:20px}.c2{bottom:14px;right:20px}
+.eyebrow{font-size:12px;color:#84633e;font-weight:700;letter-spacing:.4px}
+h1{font-family:Amiri,serif;font-size:clamp(40px,10vw,68px);line-height:1.2;color:var(--wine);margin:8px 0 3px;text-shadow:0 2px 0 #fff}
+.subtitle{font-size:14px;color:#755e4e;margin:0 auto;max-width:440px;line-height:2}
+.scene{height:215px;max-width:540px;margin:8px auto 5px;position:relative;display:flex;align-items:flex-end;justify-content:center;isolation:isolate}
+.scene-glow{position:absolute;width:260px;height:150px;bottom:12px;border-radius:50%;background:#c58e3b26;filter:blur(16px);z-index:-1}
+.korsi{position:absolute;bottom:4px;width:300px;height:105px;background:linear-gradient(160deg,#9a4b37,#57252a 70%);border:5px solid #6d302b;border-radius:16px 16px 9px 9px;box-shadow:0 13px 18px #4b251b35}
+.korsi:before{content:"";position:absolute;inset:10px;border:1px solid #d3a65f;border-radius:9px;background:repeating-linear-gradient(45deg,#a65a42 0 8px,#8e4236 8px 16px)}
+.korsi:after{content:"";position:absolute;left:-15px;right:-15px;bottom:-11px;height:13px;border-radius:8px;background:#4b1b21;box-shadow:0 5px 0 #35151a}
+.korsi-cloth{position:absolute;bottom:82px;width:315px;height:30px;border-radius:50% 50% 8px 8px;background:linear-gradient(#f1d99f,#c69a56);border:2px solid #8e6337;box-shadow:0 4px 8px #44251d30}
+.korsi-cloth:after{content:"✦  ❧  ✦  ❧  ✦";display:block;text-align:center;color:#7a3b31;font-size:14px;line-height:26px}
+.book{position:absolute;bottom:94px;left:50%;transform:translateX(-50%) rotate(-3deg);width:150px;height:88px;z-index:3;filter:drop-shadow(0 8px 6px #3b1b1b45)}
+.book-cover{position:absolute;inset:0;border-radius:5px 10px 10px 5px;background:linear-gradient(130deg,#7d1e2d,#3b1018);border:3px double #d4ad66;box-shadow:inset 5px 0 8px #18090d55}
+.book-cover:before{content:"";position:absolute;inset:8px;border:1px solid #d9b66e;border-radius:3px}
+.book-cover:after{content:"دیوان حافظ";position:absolute;inset:0;display:grid;place-items:center;color:#f1d89b;font-family:Amiri,serif;font-size:25px;text-shadow:0 1px #271015}
+.book-pages{position:absolute;right:5px;top:5px;bottom:5px;width:8px;background:repeating-linear-gradient(0deg,#fff2d7 0 2px,#cdbb91 2px 3px);transform:translateX(7px);border-radius:0 3px 3px 0}
+.pomegranate{position:absolute;bottom:88px;right:calc(50% - 205px);width:73px;height:80px;z-index:4;animation:float 4s ease-in-out infinite}
+.pom-body{position:absolute;bottom:0;left:7px;width:60px;height:60px;border-radius:48% 48% 45% 45%;background:radial-gradient(circle at 30% 25%,#ed7a65 0,#b62b3b 38%,#741526 100%);box-shadow:inset -6px -7px 12px #4b0e1d55,0 7px 12px #4b1b1b30}
+.pom-body:before{content:"";position:absolute;top:-8px;left:22px;width:18px;height:17px;background:#b72d3c;clip-path:polygon(50% 0,62% 44%,100% 22%,77% 70%,90% 100%,10% 100%,23% 70%,0 22%,38% 44%)}
+.pom-leaf{position:absolute;top:0;left:32px;width:17px;height:10px;border-radius:100% 0 100% 0;background:#49633e;transform:rotate(-20deg)}
+.pom-seed{position:absolute;width:6px;height:7px;background:#f6c1a1;border-radius:60% 60% 55% 55%;opacity:.8}
+.s1{top:20px;left:20px}.s2{top:33px;left:39px}.s3{top:42px;left:22px}
+.teacup{position:absolute;bottom:88px;left:calc(50% - 205px);width:58px;height:49px;border-radius:5px 5px 22px 22px;background:linear-gradient(90deg,#f3e3bf,#c99d5a);border:3px solid #8e6137;box-shadow:0 5px 8px #4b1b1b30}
+.teacup:before{content:"";position:absolute;right:-18px;top:7px;width:20px;height:23px;border:5px solid #a87943;border-left:0;border-radius:0 15px 15px 0}
+.teacup:after{content:"";position:absolute;left:8px;top:-8px;width:35px;height:10px;border-radius:50%;background:#6d382b;border:2px solid #d4b579}
+.steam{position:absolute;bottom:140px;left:calc(50% - 185px);font-size:20px;color:#a98965;letter-spacing:5px;animation:steam 2.4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-6px) rotate(3deg)}}@keyframes steam{0%,100%{opacity:.25;transform:translateY(4px)}50%{opacity:.8;transform:translateY(-5px)}}
+.intention{margin:12px auto 0;padding:15px 16px;max-width:520px;background:#fffaf0b8;border:1px solid #d8bd8a;border-radius:17px}
+.intention label{display:block;color:#71553d;font-size:13px;font-weight:700;margin-bottom:8px}
+.intention input{width:100%;border:1px solid #d7c39e;background:#fffdf7;border-radius:11px;padding:12px 13px;font:inherit;font-size:14px;color:var(--ink);outline:none}
+.intention input:focus{border-color:#9b6b37;box-shadow:0 0 0 3px #c49b5722}
+.primary{margin-top:13px;border:0;border-radius:13px;padding:14px 25px;background:linear-gradient(135deg,#792033,#3b1018);color:#fff3d7;font:700 15px Vazirmatn;box-shadow:0 7px 16px #4a172b3d;cursor:pointer;transition:.25s;min-width:230px}
+.primary:hover{transform:translateY(-2px);box-shadow:0 10px 20px #4a172b50}.primary:disabled{opacity:.65;cursor:wait;transform:none}
+.hint{font-size:11px;color:#8b7867;margin:10px 0 0}
+.result{display:none;margin:20px auto 0;max-width:690px;animation:rise .7s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.paper{position:relative;padding:25px 22px 23px;border-radius:7px;background:linear-gradient(100deg,#f3e6c9,#fffaf0 8%,#fffaf0 92%,#ead8b4);border:1px solid #d7bd8b;box-shadow:0 12px 30px #50351e24}
+.paper:before{content:"";position:absolute;inset:8px;border:1px solid #d8c298;pointer-events:none}
+.paper h2{font-family:Amiri,serif;color:var(--wine);font-size:27px;margin:0 0 13px}
+.poem{font-family:Amiri,serif;font-size:clamp(18px,4vw,23px);line-height:2.05;color:#43232b;white-space:pre-line;margin:0 auto;max-width:560px}
+.poem .couplet{margin:0 0 8px}
+.interpretation{margin-top:17px;padding:17px 18px;text-align:right;background:#f5eddd;border-right:4px solid var(--gold);border-radius:9px;line-height:2.15;font-size:14px}
+.interpretation h3{margin:0 0 6px;color:#6b2731;font-size:16px}
+.interpretation p{margin:0}
+.advice{margin-top:11px;color:#665347;font-size:13px}
+.actions{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.secondary{border:1px solid #b58c54;background:#fff8e9;color:#5d382e;border-radius:10px;padding:10px 16px;font:600 13px Vazirmatn;cursor:pointer}
+.loader{display:none;margin:24px auto 0;max-width:540px;text-align:center}
+.loader-box{padding:19px 14px 17px;border:1px solid #d1b47d;border-radius:18px;background:#fff8e9d9}
+.loader-title{font-family:Amiri,serif;color:#5b1c2a;font-size:22px;margin:0 0 7px}
+.loader-sub{font-size:12px;color:#7c6655;min-height:22px}
+.book-stage{height:150px;display:flex;justify-content:center;align-items:center;perspective:850px}
+.flipbook{position:relative;width:190px;height:124px;transform-style:preserve-3d;filter:drop-shadow(0 8px 8px #42201e30)}
+.back-cover{position:absolute;inset:0;background:#4b1420;border:3px solid #c8a15f;border-radius:5px 10px 10px 5px}
+.sheet{position:absolute;top:5px;bottom:5px;left:5px;right:8px;transform-origin:right center;transform-style:preserve-3d;background:#fff4d9;border:1px solid #c9ad7c;border-radius:2px 5px 5px 2px;box-shadow:inset 0 0 0 5px #f8ebcf}
+.sheet:after{content:"❧   ✦   ❧";position:absolute;inset:0;display:grid;place-items:center;color:#9a7541;font-size:17px}
+.sheet:nth-child(2){z-index:3;animation:turn 1.35s .25s ease-in-out infinite}
+.sheet:nth-child(3){z-index:2;animation:turn 1.35s .55s ease-in-out infinite}
+.sheet:nth-child(4){z-index:1;animation:turn 1.35s .85s ease-in-out infinite}
+@keyframes turn{0%,12%{transform:rotateY(0)}65%,100%{transform:rotateY(-178deg)}}
+.progress{height:5px;max-width:300px;margin:10px auto 0;background:#ead9b9;border-radius:8px;overflow:hidden}
+.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,#9b3342,#d4a95e);border-radius:8px;animation:progress 5.8s linear forwards}
+@keyframes progress{to{width:100%}}
+.footer{text-align:center;margin-top:25px;color:#745e4b;font-size:11px;line-height:2}
+.footer strong{color:#5a2630;font-size:12px}
+.social{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-top:7px}
+.social a{color:#754b36;text-decoration:none;border-bottom:1px dotted #a8895c}
+.ornament{color:#a57b42;letter-spacing:7px;font-size:17px;margin:12px 0 0}
+@media(max-width:480px){.page{width:min(100% - 18px,850px);padding-top:15px}.hero{padding:24px 12px 20px;border-radius:22px}.scene{height:195px;transform:scale(.9);transform-origin:center bottom;margin-top:0;margin-bottom:-8px}.pomegranate{right:calc(50% - 177px)}.teacup{left:calc(50% - 177px)}.paper{padding:22px 15px}.poem{font-size:18px}.korsi{width:280px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<div class="ornament a">❀</div><div class="ornament b">❦</div>
-<header>جامعه اسلامی دانشجویان دانشگاه شهرکرد <span class="mark">✦ ❦ ✦</span></header>
-<section class="hero">
-<div class="eyebrow">به نام عشق و روشنایی</div>
-<h1>فال حافظ</h1>
-<p class="subtitle">لحظه‌ای مکث؛ نیتی از دل؛ و ورقی از دیوان خواجه شیراز</p>
-<div class="book-stage" aria-label="دیوان حافظ">
-<span class="spark s1">✧</span><span class="spark s2">✦</span><span class="spark s3">✧</span>
-<div class="book" id="book">
-<div class="book-pages"></div><div class="book-spine"></div>
-<div class="book-cover">
-<div class="cover-title">دیوان حافظ</div><div class="cover-seal">❦</div>
-<div class="cover-small">لسان‌الغیب · شیراز</div>
-</div></div></div>
-<p class="hint" id="hint">چشمانت را ببند و نیت کن...</p>
-<button class="primary" id="draw">نیت کردم؛ دیوان را بگشا</button>
-<div class="loading-text" id="loading" aria-live="polite"></div>
-</section>
-<main><section class="result" id="result" aria-live="polite"></section></main>
-<section class="saved">
-<div class="saved-toggle"><span>✦ فال‌های به‌یادماندنی</span><button id="toggleSaved">☆ فال‌های ذخیره‌شده</button></div>
-<div class="saved-list" id="savedList"></div>
-</section>
-<footer>
-<div>جامعه اسلامی دانشجویان دانشگاه شهرکرد</div>
-<a href="https://eitaa.com/jad_sku" target="_blank">ایتا</a>
-<a href="https://t.me/jad_sku" target="_blank">تلگرام</a>
-<a href="https://takl.ink/Jad.sku/" target="_blank">راه‌های ارتباطی</a>
-</footer>
-<div class="toast" id="toast"></div>
+<main class="page">
+  <div class="topline">شب شعر و روشنای دل</div>
+  <section class="hero">
+    <span class="corner c1">❧</span><span class="corner c2">❧</span>
+    <div class="eyebrow">به نام خداوند جان و خرد</div>
+    <h1>فال حافظ</h1>
+    <p class="subtitle">لحظه‌ای درنگ کن، نیتت را به دل بسپار و با غزل‌های خواجه شیراز همراه شو.</p>
+    <div class="scene" aria-label="تصویر نمادین کرسی، انار و دیوان حافظ">
+      <div class="scene-glow"></div>
+      <div class="korsi"></div><div class="korsi-cloth"></div>
+      <div class="book"><div class="book-cover"></div><div class="book-pages"></div></div>
+      <div class="pomegranate"><div class="pom-leaf"></div><div class="pom-body"><i class="pom-seed s1"></i><i class="pom-seed s2"></i><i class="pom-seed s3"></i></div></div>
+      <div class="teacup"></div><div class="steam">〰 〰</div>
+    </div>
+    <div class="intention">
+      <label for="niyat">اگر دوست داری، نیتت را در دل مرور کن؛ نوشتنش اختیاری است.</label>
+      <input id="niyat" type="text" maxlength="120" placeholder="نیت من... (اختیاری)">
+      <button class="primary" id="falBtn" onclick="getFal()">✦ نیت کردم؛ دیوان را بگشا ✦</button>
+      <p class="hint">چند لحظه به خودت فرصت بده؛ دیوان با آرامش گشوده می‌شود.</p>
+    </div>
+  </section>
+
+  <section class="loader" id="loader" aria-live="polite">
+    <div class="loader-box">
+      <p class="loader-title">لحظه‌ای با حافظ...</p>
+      <div class="book-stage">
+        <div class="flipbook">
+          <div class="back-cover"></div><div class="sheet"></div><div class="sheet"></div><div class="sheet"></div>
+        </div>
+      </div>
+      <div class="loader-sub" id="loaderText">نیتت را در دل نگه دار؛ دیوان در حال گشوده شدن است...</div>
+      <div class="progress"><span id="progressBar"></span></div>
+    </div>
+  </section>
+
+  <section class="result" id="result">
+    <div class="paper">
+      <h2>✧ غزل امروز تو ✧</h2>
+      <div class="poem" id="poem"></div>
+      <div class="interpretation">
+        <h3>برداشت و تعبیر فال</h3>
+        <p id="meaning"></p>
+        <div class="advice" id="advice"></div>
+      </div>
+      <div class="actions">
+        <button class="secondary" onclick="copyFal()">کپی فال</button>
+        <button class="secondary" onclick="shareFal()">اشتراک‌گذاری</button>
+        <button class="secondary" onclick="getFal()">فال دوباره</button>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="ornament">❧ ✦ ❧</div>
+    <strong>جامعه اسلامی دانشجویان دانشگاه شهرکرد</strong>
+    <div class="social">
+      <a href="https://eitaa.com/jad_sku" target="_blank" rel="noopener">ایتا</a>
+      <a href="https://t.me/jad_sku" target="_blank" rel="noopener">تلگرام</a>
+      <a href="https://takl.ink/Jad.sku/" target="_blank" rel="noopener">راه‌های ارتباطی</a>
+    </div>
+  </footer>
+</main>
+
 <script>
 const API='https://api.ganjoor.net/api/ganjoor/poem/random?poetId=7';
-const reflections=[
-'این غزل را بهانه‌ای برای مکث و نگاه دوباره به نیتت بدان. امید و صبوری، وقتی با تصمیمی سنجیده همراه شوند، راه را روشن‌تر می‌کنند.',
-'در مسیر خواسته‌هایت شتاب‌زده تصمیم نگیر. با دل آرام، چشم باز و قدم‌های پیوسته پیش برو؛ فرصت‌های خوب را با تلاش و آگاهی دنبال کن.',
-'هر دشواری می‌تواند فرصتی برای شناخت بهتر خود و انتخابی تازه باشد. به توانایی‌هایت اعتماد کن و از تجربه‌های مسیر بیاموز.',
-'این فال دعوتی است به حفظ امید، مهربانی و خرد. برای رسیدن به خواسته‌ات سهم خودت را انجام بده و نتیجه را با آرامش بپذیر.'
+let currentFal='';
+const messages=[
+'نیتت را روشن نگه دار و برای رسیدن به خواسته‌ات، شتاب‌زده تصمیم نگیر. این فال بیش از آن‌که وعده‌ای قطعی بدهد، تو را به صبر، سنجیدن شرایط و برداشتن قدمی سنجیده دعوت می‌کند.',
+'در مسیر پیش رو، امید و گشایش را از یاد نبر؛ اما امید را با اقدام همراه کن. اگر منتظر خبری یا تغییری هستی، پیگیری آرام و حفظ آمادگی از بی‌قراری سودمندتر است.',
+'این غزل می‌تواند یادآور ارزش صداقت در رابطه‌ها و تصمیم‌ها باشد. از پنهان‌کاری و قضاوت عجولانه فاصله بگیر و پیش از اعتماد یا دل‌کندن، نشانه‌ها را با واقع‌بینی بررسی کن.',
+'اگر با مانع یا تأخیری روبه‌رو شده‌ای، آن را پایان راه تلقی نکن. بخشی از مسیر به شکیبایی و بازنگری نیاز دارد؛ از تجربه‌های گذشته درس بگیر و راهی عملی‌تر انتخاب کن.',
+'فال تو دعوتی است به رها کردن دل‌مشغولی‌های فرساینده. آنچه در اختیار توست با دقت انجام بده و درباره آنچه بیرون از اختیار توست، آرامش و توکل را جایگزین نگرانی مداوم کن.',
+'در موضوع عاطفی یا دوستی، مهر را با عزت‌نفس و مرزبندی همراه کن. گفت‌وگوی صریح و محترمانه می‌تواند سوءتفاهم را کم کند؛ اما برای تصمیم مهم، تنها به احساس لحظه‌ای تکیه نکن.',
+'نشانه‌ای از فرصت و حرکت در مضمون این فال دیده می‌شود: توانایی‌هایت را دست‌کم نگیر و کار عقب‌افتاده را به قدم‌های کوچک تقسیم کن. فرصت زمانی ارزشمند است که برای استفاده از آن آماده باشی.',
+'این فال به تعادل میان خواستن و واقع‌بینی اشاره دارد. آرزو داشتن خوب است، اما بهتر است زمان، امکانات و پیامدهای انتخابت را هم بسنجی؛ تصمیم آرام و مسئولانه، از شتاب نتیجه بهتری می‌دهد.'
 ];
-let current=null,busy=false;
-const $=id=>document.getElementById(id);
-function toast(t){$('toast').textContent=t;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),2300)}
-function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-async function fetchPoem(){
- const res=await fetch(API,{cache:'no-store'});
- if(!res.ok)throw new Error('API error');
- const data=await res.json();
- const verses=(data.verses||[]).map(v=>v.text).filter(Boolean);
- if(!verses.length)throw new Error('No verses');
- return {id:data.id||Date.now(),title:data.title||'غزل حافظ',verses};
+const themes=[
+{keys:['صبر','شکیب','انتظار','دیر','فراق','هجر','غم','بلا'],text:'در مضمون این غزل، صبر در برابر دشواری و گذر از روزهای سنگین برجسته است. اگر کاری دیر پیش می‌رود، از ناامیدی یا تصمیم عجولانه دوری کن؛ شرایط را دوباره بسنج و پیوسته قدم بردار.',tip:'پیشنهاد: یک اقدام کوچک و قابل انجام برای همین هفته مشخص کن.'},
+{keys:['وصال','یار','دوست','وصل','دیدار','معشوق','عشق','دلدار'],text:'محور عاطفی غزل، مهر و اشتیاق به پیوند و دیدار است. در نیت‌های مربوط به رابطه، صداقت و گفت‌وگوی روشن اهمیت دارد؛ علاقه را با شناخت و احترام دوطرفه همراه کن.',tip:'پیشنهاد: به جای حدس زدن، با آرامش درباره خواسته‌ها و نگرانی‌ها گفت‌وگو کن.'},
+{keys:['سفر','راه','قافله','منزل','رهرو','کوچ'],text:'تصویر راه و سفر در این غزل می‌تواند نماد تغییر و عبور از مرحله‌ای تازه باشد. برای شروعی نو آماده باش، اما پیش از حرکت، مقصد و مقدمات را روشن کن.',tip:'پیشنهاد: قدم نخست و نیازهای واقعی مسیر را روی کاغذ بیاور.'},
+{keys:['صبح','سحر','بهار','گل','شکوفه','نسیم','امید','نوید'],text:'نشانه‌های تازگی و روشنایی در این غزل، برداشتی امیدوارانه به دست می‌دهد. دوره‌ای تازه می‌تواند با تغییر نگاه و کوشش تو آغاز شود؛ فرصت را ببین و برای آن آماده باش.',tip:'پیشنهاد: یک فرصت را که مدتی به تعویق انداخته‌ای، دوباره بررسی کن.'},
+{keys:['زاهد','ریا','واعظ','تزویر','ظاهر','دروغ','عیب'],text:'لحن انتقادی غزل نسبت به ریا و ظاهر‌گرایی، دعوتی به صداقت و یکرنگی است. در تصمیم خود، حقیقت را بر حرف مردم و نمایش ظاهری ترجیح بده؛ البته از قضاوت شتاب‌زده درباره دیگران هم بپرهیز.',tip:'پیشنهاد: نیت و انگیزه خودت را صادقانه بازبینی کن.'},
+{keys:['باده','می','خرابات','مستی','ساقی','میخانه'],text:'زبان نمادین باده و رهایی در شعر حافظ، اغلب به شور زندگی، رهایی از تظاهر و نگاه متفاوت اشاره دارد. این مضمون را دعوتی به سبک‌تر گرفتن سخت‌گیری‌های بی‌ثمر بدان، نه بی‌احتیاطی در انتخاب‌ها.',tip:'پیشنهاد: میان جدیت در هدف و آرامش درونی تعادل برقرار کن.'},
+{keys:['دولت','اقبال','بخت','گنج','مراد','کام','فتح'],text:'در این غزل می‌توان نشانه‌هایی از بخت و رسیدن به مقصود دید. برداشت امیدوارانه آن، استفاده از فرصت همراه با تلاش و دوری از غرور است؛ نتیجه را قطعی و تضمین‌شده فرض نکن.',tip:'پیشنهاد: برای هدف مهمت برنامه‌ای روشن و واقع‌بینانه تنظیم کن.'}
+];
+ 
+function plainVerses(data){
+ let verses=data?.verses;
+ if(!Array.isArray(verses)) return '';
+ return verses.map(v=>{
+   if(typeof v==='string') return v;
+   if(v&&typeof v==='object') return [v.m1,v.m2].filter(Boolean).join('    ');
+   return '';
+ }).filter(Boolean).join('\n');
 }
-function render(p){
- current=p;
- const chosen=Math.min(2,p.verses.length-1);
- let poem=p.verses.map((v,i)=>`<div class="couplet ${i===chosen?'selected':''}">${esc(v)}</div>`).join('');
- const reflection=reflections[Math.floor(Math.random()*reflections.length)];
- $('result').innerHTML=`
- <article class="paper">
- <div class="paper-head">❦ دیوان حافظ · غزلیات ❦</div>
- <h2 class="poem-title">${esc(p.title)}</h2>
- <div class="poem">${poem}</div>
- <div class="interpret"><h3>✦ برداشت و تأمل</h3><p>${reflection}</p></div>
- <div class="advice"><h3>✦ پیام فال</h3><p>با امیدواری و دوراندیشی پیش برو. نیت نیک را با تلاش، صداقت و انتخاب‌های سنجیده همراه کن.</p></div>
- <div class="actions">
- <button class="soft" id="save">☆ ذخیره فال</button>
- <button class="soft" id="share">↗ اشتراک‌گذاری</button>
- <button class="soft" id="copy">کپی غزل</button>
- <button class="soft" id="again">فال دیگری</button>
- </div></article>`;
- $('result').classList.remove('show');void $('result').offsetWidth;$('result').classList.add('show');
- $('save').onclick=save;$('share').onclick=share;$('copy').onclick=()=>copy(p.verses.join('\n'));$('again').onclick=draw;
+function getInterpretation(poem){
+ const p=poem.toLowerCase();
+ let best=null,bestScore=0;
+ for(const t of themes){
+   let score=t.keys.reduce((n,k)=>n+(p.includes(k)?1:0),0);
+   if(score>bestScore){bestScore=score;best=t;}
+ }
+ if(best&&bestScore>0)return {text:best.text,tip:best.tip};
+ const idx=Math.floor(Math.random()*messages.length);
+ return {text:messages[idx],tip:'یادآوری: فال حافظ را می‌توان الهام و تأملی ادبی دانست؛ تصمیم‌های مهم را با شناخت، مشورت و بررسی واقعیت‌ها بگیر.'};
 }
-async function draw(){
- if(busy)return;busy=true;
- $('draw').disabled=true;$('loading').textContent='دیوان در حال گشوده شدن است...';
- $('hint').textContent='لحظه‌ای صبر کن؛ ورق‌های دیوان در گردش‌اند...';
- const book=$('book');book.classList.remove('opening');void book.offsetWidth;book.classList.add('opening');
+function wait(ms){return new Promise(resolve=>setTimeout(resolve,ms))}
+async function getFal(){
+ const btn=document.getElementById('falBtn');
+ const loader=document.getElementById('loader');
+ const result=document.getElementById('result');
+ btn.disabled=true;
+ result.style.display='none';
+ loader.style.display='block';
+ document.getElementById('loaderText').textContent='نیتت را در دل نگه دار؛ دیوان در حال گشوده شدن است...';
+ const bar=document.getElementById('progressBar');
+ bar.style.animation='none';
+ void bar.offsetWidth;
+ bar.style.animation='progress 5.8s linear forwards';
+ const start=Date.now();
+ const phase=setTimeout(()=>{
+   document.getElementById('loaderText').textContent='ورق‌ها یکی‌یکی گشوده می‌شوند؛ اندکی دیگر...';
+ },1900);
+ let data=null,error=null;
  try{
- const p=await fetchPoem();
- await new Promise(r=>setTimeout(r,1250));
- render(p);$('result').scrollIntoView({behavior:'smooth',block:'start'});
- $('hint').textContent='فال تو از دیوان حافظ گشوده شد.';
+   const response=await fetch(API,{headers:{'Accept':'application/json'},cache:'no-store'});
+   if(!response.ok)throw new Error('HTTP '+response.status);
+   data=await response.json();
+   if(!plainVerses(data))throw new Error('ساختار پاسخ نامعتبر است');
+ }catch(e){error=e;}
+ const remaining=Math.max(0,5800-(Date.now()-start));
+ await wait(remaining);
+ clearTimeout(phase);
+ loader.style.display='none';
+ btn.disabled=false;
+ if(error){
+   result.style.display='block';
+   document.getElementById('poem').textContent='در گشودن دیوان مشکلی پیش آمد.';
+   document.getElementById('meaning').textContent='ارتباط با سرویس دریافت غزل برقرار نشد. اتصال اینترنت را بررسی کن و دوباره تلاش کن. اگر این مشکل در GitHub Pages ادامه داشت، ممکن است سرویس بیرونی موقتاً در دسترس نباشد.';
+   document.getElementById('advice').textContent='لطفاً چند لحظه بعد دوباره امتحان کن.';
+   currentFal='در گشودن دیوان مشکلی پیش آمد.';
+   return;
+ }
+ const poem=plainVerses(data);
+ const interpretation=getInterpretation(poem);
+ document.getElementById('poem').textContent=poem;
+ document.getElementById('meaning').textContent=interpretation.text;
+ document.getElementById('advice').textContent=interpretation.tip;
+ result.style.display='block';
+ currentFal='فال حافظ\n\n'+poem+'\n\nبرداشت و تعبیر فال\n'+interpretation.text+'\n'+interpretation.tip;
+ result.scrollIntoView({behavior:'smooth',block:'start'});
+}
+async function copyFal(){
+ if(!currentFal)return;
+ try{
+   await navigator.clipboard.writeText(currentFal);
+   alert('متن فال کپی شد.');
  }catch(e){
- $('hint').textContent='اتصال به دیوان برقرار نشد.';
- toast('دریافت غزل ممکن نشد؛ اتصال اینترنت را بررسی کن.');
- console.error(e);
- }finally{
- busy=false;$('draw').disabled=false;$('loading').textContent='';
- setTimeout(()=>book.classList.remove('opening'),1500);
+   alert('امکان کپی خودکار نیست؛ متن فال را انتخاب و کپی کن.');
  }
 }
-function saved(){try{return JSON.parse(localStorage.getItem('jadHafezSaved')||'[]')}catch(e){return[]}}
-function save(){
- if(!current)return;let a=saved();
- if(a.some(x=>x.id===current.id)){toast('این فال قبلاً ذخیره شده است.');return}
- a.unshift(current);localStorage.setItem('jadHafezSaved',JSON.stringify(a));drawSaved();toast('فال ذخیره شد.');
+async function shareFal(){
+ if(!currentFal)return;
+ if(navigator.share){
+   try{await navigator.share({title:'فال حافظ',text:currentFal});}
+   catch(e){}
+ }else{
+   copyFal();
+ }
 }
-function drawSaved(){
- let a=saved();$('savedList').innerHTML=a.length?a.map((p,i)=>`<div class="saved-item"><span>${esc(p.title)}</span><span><button onclick="openSaved(${i})">نمایش</button> · <button onclick="removeSaved(${i})">حذف</button></span></div>`).join(''):'هنوز فالی ذخیره نکرده‌ای.';
-}
-function openSaved(i){let p=saved()[i];if(p){render(p);$('result').scrollIntoView({behavior:'smooth'})}}
-function removeSaved(i){let a=saved();a.splice(i,1);localStorage.setItem('jadHafezSaved',JSON.stringify(a));drawSaved()}
-async function copy(t){try{await navigator.clipboard.writeText(t);toast('متن کپی شد.')}catch(e){toast('امکان کپی خودکار در این مرورگر فعال نیست.')}}
-async function share(){if(!current)return;let t=current.verses.join('\n')+'\n\nفال حافظ | جامعه اسلامی دانشجویان دانشگاه شهرکرد';if(navigator.share){try{await navigator.share({title:'فال حافظ',text:t})}catch(e){}}else copy(t)}
-$('draw').onclick=draw;
-$('toggleSaved').onclick=()=>$('savedList').classList.toggle('open');
-drawSaved();
 </script>
 </body>
 </html>
