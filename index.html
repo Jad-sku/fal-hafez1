@@ -13,632 +13,646 @@
 
 <style>
 :root {
-  --wine: #641c2b;
-  --wine-dark: #3d101b;
-  --red: #8d3040;
-  --cream: #f7edda;
-  --paper: #fff9ec;
-  --gold: #c69a51;
-  --gold-light: #e8c987;
-  --ink: #38251f;
-  --green: #294b3a;
+  --wine:#641c2b;
+  --wine-dark:#3d101b;
+  --red:#8d3040;
+  --cream:#f7edda;
+  --paper:#fff9ec;
+  --gold:#c69a51;
+  --gold-light:#e8c987;
+  --ink:#38251f;
 }
 
 * {
-  box-sizing: border-box;
+  box-sizing:border-box;
+}
+
+html {
+  scroll-behavior:smooth;
 }
 
 body {
-  margin: 0;
-  min-height: 100vh;
-  font-family: "Vazirmatn", sans-serif;
-  color: var(--cream);
+  margin:0;
+  min-height:100vh;
+  font-family:"Vazirmatn",sans-serif;
+  color:var(--cream);
   background:
-    radial-gradient(ellipse at top, #873747 0%, transparent 55%),
-    linear-gradient(145deg, #2d1018, #641c2b 55%, #35131c);
-  overflow-x: hidden;
+    radial-gradient(ellipse at top,#873747 0%,transparent 55%),
+    linear-gradient(145deg,#2d1018,#641c2b 55%,#35131c);
+  overflow-x:hidden;
 }
 
 body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  opacity: .12;
-  background-image:
-    radial-gradient(#e7c88b 1px, transparent 1px);
-  background-size: 23px 23px;
+  content:"";
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  opacity:.12;
+  background-image:radial-gradient(#e7c88b 1px,transparent 1px);
+  background-size:23px 23px;
 }
 
 .container {
-  width: min(100% - 28px, 850px);
-  margin: auto;
-  position: relative;
-  z-index: 1;
+  width:min(100% - 28px,850px);
+  margin:auto;
+  position:relative;
+  z-index:1;
 }
 
 header {
-  text-align: center;
-  padding: 30px 10px 12px;
+  text-align:center;
+  padding:30px 10px 12px;
 }
 
 .header-mark {
-  color: var(--gold-light);
-  font-size: 25px;
-  margin-bottom: 5px;
+  color:var(--gold-light);
+  font-size:25px;
+  margin-bottom:5px;
 }
 
 header h1 {
-  font-family: "Amiri", serif;
-  font-size: clamp(35px, 8vw, 55px);
-  color: #f4d89f;
-  margin: 0;
-  text-shadow: 0 3px 15px #1d080c;
+  font-family:"Amiri",serif;
+  font-size:clamp(35px,8vw,55px);
+  color:#f4d89f;
+  margin:0;
+  text-shadow:0 3px 15px #1d080c;
 }
 
 header p {
-  color: #ead8bd;
-  font-size: 13px;
-  margin: 3px 0;
+  color:#ead8bd;
+  font-size:13px;
+  margin:3px 0;
 }
 
 .gold-line {
-  width: 130px;
-  height: 1px;
-  margin: 16px auto;
-  background: linear-gradient(to right, transparent, var(--gold), transparent);
+  width:130px;
+  height:1px;
+  margin:16px auto;
+  background:linear-gradient(to right,transparent,var(--gold),transparent);
 }
 
 .intro {
-  text-align: center;
-  padding: 8px 15px 15px;
-  line-height: 2;
-  color: #f1dfc3;
-  font-size: 14px;
+  text-align:center;
+  padding:8px 15px 15px;
+  line-height:2;
+  color:#f1dfc3;
+  font-size:14px;
 }
 
-/* صحنه یلدا */
+/* صحنه یلدایی */
 
 .yalda-scene {
-  position: relative;
-  max-width: 590px;
-  height: 270px;
-  margin: 5px auto 18px;
-  display: flex;
-  align-items: end;
-  justify-content: center;
+  position:relative;
+  max-width:590px;
+  height:300px;
+  margin:5px auto 10px;
 }
 
 .wall-glow {
-  position: absolute;
-  width: 270px;
-  height: 230px;
-  top: 5px;
-  left: 50%;
-  transform: translateX(-50%);
-  background: radial-gradient(ellipse, #a65b50 0%, transparent 70%);
-  opacity: .35;
+  position:absolute;
+  width:270px;
+  height:230px;
+  top:5px;
+  left:50%;
+  transform:translateX(-50%);
+  background:radial-gradient(ellipse,#a65b50 0%,transparent 70%);
+  opacity:.35;
 }
 
 .window {
-  position: absolute;
-  top: 12px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 175px;
-  height: 130px;
-  border: 5px solid #c99b5a;
-  border-radius: 85px 85px 8px 8px;
-  background:
-    linear-gradient(135deg, #172c3a, #243e4c);
-  overflow: hidden;
-  box-shadow: 0 0 20px #e7b96b22;
+  position:absolute;
+  top:5px;
+  left:50%;
+  transform:translateX(-50%);
+  width:175px;
+  height:130px;
+  border:5px solid #c99b5a;
+  border-radius:85px 85px 8px 8px;
+  background:linear-gradient(135deg,#172c3a,#243e4c);
+  overflow:hidden;
+  box-shadow:0 0 20px #e7b96b22;
 }
 
 .window::before,
 .window::after {
-  content: "";
-  position: absolute;
-  background: #c99b5a;
+  content:"";
+  position:absolute;
+  background:#c99b5a;
 }
 
 .window::before {
-  width: 4px;
-  height: 100%;
-  left: 50%;
+  width:4px;
+  height:100%;
+  left:50%;
 }
 
 .window::after {
-  height: 4px;
-  width: 100%;
-  top: 50%;
+  height:4px;
+  width:100%;
+  top:50%;
 }
 
 .moon {
-  position: absolute;
-  width: 30px;
-  height: 30px;
-  border-radius: 50%;
-  background: #f2d89c;
-  top: 27px;
-  right: 35px;
-  box-shadow: 0 0 20px #f2d89c66;
+  position:absolute;
+  width:30px;
+  height:30px;
+  border-radius:50%;
+  background:#f2d89c;
+  top:27px;
+  right:35px;
+  box-shadow:0 0 20px #f2d89c66;
 }
 
 .star {
-  position: absolute;
-  color: #f5d99d;
-  font-size: 12px;
+  position:absolute;
+  color:#f5d99d;
+  font-size:12px;
 }
 
-.star.one { left: 30px; top: 35px; }
-.star.two { left: 60px; top: 70px; }
-.star.three { right: 35px; top: 78px; }
+.star.one {left:30px;top:35px}
+.star.two {left:60px;top:70px}
+.star.three {right:35px;top:78px}
 
-.korsi-area {
-  position: absolute;
-  bottom: 14px;
-  width: 100%;
-  height: 125px;
-  display: flex;
-  justify-content: center;
-  align-items: end;
+/* میز مربعی کرسی */
+
+.square-table {
+  position:absolute;
+  width:270px;
+  height:155px;
+  bottom:12px;
+  left:50%;
+  transform:translateX(-50%);
+  z-index:3;
 }
 
-.korsi {
-  position: relative;
-  width: 285px;
-  height: 95px;
-  background: #a66c39;
-  border-radius: 10px 10px 5px 5px;
-  box-shadow: 0 13px 17px #17080b88;
+.table-wood {
+  position:absolute;
+  width:100%;
+  height:105px;
+  bottom:0;
+  background:linear-gradient(90deg,#60351e,#a16a3e,#694027);
+  border-radius:5px;
+  box-shadow:0 13px 17px #17080b77;
 }
 
-.korsi-top {
-  position: absolute;
-  width: 310px;
-  height: 45px;
-  top: -22px;
-  left: -12px;
+.quilt-top {
+  position:absolute;
+  top:5px;
+  left:0;
+  width:100%;
+  height:45px;
+  z-index:4;
+  border:3px solid #d6aa68;
+  border-radius:9px;
   background:
-    repeating-linear-gradient(90deg, transparent 0 35px, #ffffff0b 36px 38px),
-    linear-gradient(140deg, #9a2437, #c04b52 48%, #7c1c2d);
-  border: 2px solid #d8a85f;
-  border-radius: 9px;
-  box-shadow: inset 0 0 0 4px #6c1725;
-  z-index: 2;
+    radial-gradient(circle at 15px 15px,#e7c58a 1px,transparent 2px),
+    linear-gradient(135deg,#8e2638,#bd4a55,#781a2c);
+  box-shadow:inset 0 0 0 3px #6b1929;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:#f4d69b;
+  font-size:13px;
 }
 
-.korsi-top::after {
-  content: "✦";
-  position: absolute;
-  color: #f3d38d;
-  font-size: 23px;
-  top: 7px;
-  left: 50%;
-  transform: translateX(-50%);
+.quilt-front {
+  position:absolute;
+  top:43px;
+  left:0;
+  width:100%;
+  height:85px;
+  z-index:5;
+  background:
+    radial-gradient(circle at 20px 20px,#e9c98e 1px,transparent 2px),
+    linear-gradient(110deg,#791b2d,#a93648 50%,#791b2d);
+  border:2px solid #d4a45d;
+  border-top:0;
+  border-radius:0 0 12px 12px;
+  box-shadow:inset 0 -5px 0 #631523;
 }
 
-.korsi-cloth {
-  position: absolute;
-  top: 12px;
-  left: -13px;
-  width: 310px;
-  height: 75px;
-  background: linear-gradient(110deg, #791b2d, #b33b4b, #7b1b2b);
-  border-radius: 0 0 13px 13px;
-  border-bottom: 5px solid #d2a05a;
-  z-index: 3;
+.quilt-front::after {
+  content:"✧     ❧     ✦     ❧     ✧";
+  position:absolute;
+  top:30px;
+  width:100%;
+  text-align:center;
+  color:#f1d49a;
+  font-size:14px;
 }
 
-.korsi-cloth::before {
-  content: "✧     ✦     ✧     ✦     ✧";
-  position: absolute;
-  color: #e8c98a;
-  font-size: 13px;
-  top: 22px;
-  left: 50%;
-  transform: translateX(-50%);
-  white-space: nowrap;
+.quilt-side {
+  position:absolute;
+  top:45px;
+  right:-10px;
+  width:15px;
+  height:72px;
+  background:#74192a;
+  border-right:2px solid #d5a45f;
+  border-radius:0 0 7px 0;
+  z-index:4;
 }
 
-.korsi-leg {
-  position: absolute;
-  width: 17px;
-  height: 42px;
-  background: linear-gradient(90deg, #5b321e, #a36b3d, #60351f);
-  bottom: -37px;
-  border-radius: 0 0 5px 5px;
+.table-leg {
+  position:absolute;
+  bottom:-8px;
+  width:17px;
+  height:38px;
+  background:linear-gradient(90deg,#58301d,#a36b3d,#59301d);
+  border-radius:0 0 5px 5px;
+  z-index:2;
 }
 
-.korsi-leg.left { left: 23px; }
-.korsi-leg.right { right: 23px; }
+.leg-one {left:13px}
+.leg-two {right:13px}
+.leg-three {left:48px}
+.leg-four {right:48px}
+
+/* دیوان حافظ */
 
 .book {
-  position: absolute;
-  width: 112px;
-  height: 77px;
-  bottom: 53px;
-  left: calc(50% - 57px);
-  z-index: 5;
-  perspective: 500px;
-}
-
-.book-cover {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(120deg, #4b1020, #85283a);
-  border: 3px solid #d3a75d;
-  border-radius: 5px;
-  box-shadow: 3px 5px 10px #18080c88;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: #f0d08d;
-  font-family: "Amiri", serif;
-  font-weight: bold;
-  font-size: 19px;
-  text-shadow: 0 1px 5px #000;
-  z-index: 3;
-}
-
-.book-cover::after {
-  content: "❧";
-  position: absolute;
-  bottom: 3px;
-  font-size: 14px;
+  position:absolute;
+  width:112px;
+  height:77px;
+  bottom:112px;
+  left:calc(50% - 56px);
+  z-index:7;
+  perspective:500px;
 }
 
 .book-pages {
-  position: absolute;
-  inset: 4px -5px 4px 5px;
-  background: #f6e8c9;
-  border-radius: 4px;
-  box-shadow: 2px 2px 3px #1b0a0c;
+  position:absolute;
+  inset:4px -5px 4px 5px;
+  background:#f6e8c9;
+  border-radius:4px;
+  box-shadow:2px 2px 3px #1b0a0c;
+}
+
+.book-cover {
+  position:absolute;
+  inset:0;
+  background:linear-gradient(120deg,#4b1020,#85283a);
+  border:3px solid #d3a75d;
+  border-radius:5px;
+  box-shadow:3px 5px 10px #18080c88;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#f0d08d;
+  font-family:"Amiri",serif;
+  font-weight:bold;
+  font-size:19px;
+  text-shadow:0 1px 5px #000;
+  z-index:3;
+}
+
+.book-cover::after {
+  content:"❧";
+  position:absolute;
+  bottom:3px;
+  font-size:14px;
 }
 
 .pomegranate {
-  position: absolute;
-  bottom: 44px;
-  right: calc(50% - 190px);
-  font-size: 48px;
-  filter: drop-shadow(0 6px 4px #19070a88);
-  z-index: 6;
+  position:absolute;
+  bottom:45px;
+  right:calc(50% - 190px);
+  font-size:48px;
+  filter:drop-shadow(0 6px 4px #19070a88);
+  z-index:8;
 }
 
 .tea {
-  position: absolute;
-  bottom: 42px;
-  left: calc(50% - 185px);
-  font-size: 42px;
-  z-index: 6;
+  position:absolute;
+  bottom:42px;
+  left:calc(50% - 185px);
+  font-size:42px;
+  z-index:8;
 }
 
 .tea-steam {
-  position: absolute;
-  left: calc(50% - 170px);
-  bottom: 90px;
-  color: #f5d9b0;
-  font-size: 22px;
-  animation: steam 2s infinite ease-in-out;
+  position:absolute;
+  left:calc(50% - 170px);
+  bottom:90px;
+  color:#f5d9b0;
+  font-size:22px;
+  animation:steam 2s infinite ease-in-out;
 }
 
 @keyframes steam {
-  0%,100% { opacity: .2; transform: translateY(5px); }
-  50% { opacity: .9; transform: translateY(-8px); }
+  0%,100% {opacity:.2;transform:translateY(5px)}
+  50% {opacity:.9;transform:translateY(-8px)}
 }
 
-/* دکمه */
+/* دکمه فال */
 
 .start-area {
-  text-align: center;
-  padding: 8px 0 30px;
+  text-align:center;
+  padding:8px 0 30px;
 }
 
 .fal-button {
-  border: 1px solid #f0d18e;
-  color: #42131d;
-  background: linear-gradient(135deg, #f3d69c, #c89a50);
-  padding: 15px 34px;
-  border-radius: 50px;
-  font-family: inherit;
-  font-weight: 800;
-  font-size: 16px;
-  cursor: pointer;
-  box-shadow: 0 6px 22px #1b070b77;
-  transition: .3s;
+  border:1px solid #f0d18e;
+  color:#42131d;
+  background:linear-gradient(135deg,#f3d69c,#c89a50);
+  padding:15px 34px;
+  border-radius:50px;
+  font-family:inherit;
+  font-weight:800;
+  font-size:16px;
+  cursor:pointer;
+  box-shadow:0 6px 22px #1b070b77;
+  transition:.3s;
 }
 
 .fal-button:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 10px 28px #1b070b99;
+  transform:translateY(-3px);
 }
 
 .fal-button:disabled {
-  opacity: .65;
-  cursor: wait;
+  opacity:.65;
+  cursor:wait;
 }
 
 .small-note {
-  color: #d8c1a6;
-  font-size: 11px;
-  margin-top: 12px;
+  color:#d8c1a6;
+  font-size:11px;
+  margin-top:12px;
 }
 
 /* انیمیشن ورق خوردن */
 
 .loader {
-  display: none;
-  position: fixed;
-  inset: 0;
-  z-index: 20;
-  background: #210b12ed;
-  align-items: center;
-  justify-content: center;
-  flex-direction: column;
-  padding: 20px;
+  display:none;
+  position:fixed;
+  inset:0;
+  z-index:20;
+  background:#210b12ed;
+  align-items:center;
+  justify-content:center;
+  flex-direction:column;
+  padding:20px;
 }
 
 .loader.active {
-  display: flex;
+  display:flex;
 }
 
 .flip-book {
-  width: 220px;
-  height: 155px;
-  position: relative;
-  perspective: 900px;
-  margin-bottom: 25px;
+  width:220px;
+  height:155px;
+  position:relative;
+  perspective:900px;
+  margin-bottom:25px;
 }
 
 .flip-book .base {
-  position: absolute;
-  inset: 0;
-  background: #f5e6c8;
-  border: 5px solid #b78a49;
-  border-radius: 7px;
-  box-shadow: 0 12px 25px #0008;
+  position:absolute;
+  inset:0;
+  background:#f5e6c8;
+  border:5px solid #b78a49;
+  border-radius:7px;
+  box-shadow:0 12px 25px #0008;
 }
 
 .flip-page {
-  position: absolute;
-  top: 5px;
-  bottom: 5px;
-  left: 50%;
-  width: 50%;
-  background: linear-gradient(90deg, #e8d5af, #fff5df);
-  border: 1px solid #d1b47c;
-  transform-origin: left center;
-  border-radius: 0 5px 5px 0;
-  z-index: 2;
-  opacity: 0;
+  position:absolute;
+  top:5px;
+  bottom:5px;
+  left:50%;
+  width:50%;
+  background:linear-gradient(90deg,#e8d5af,#fff5df);
+  border:1px solid #d1b47c;
+  transform-origin:left center;
+  border-radius:0 5px 5px 0;
+  z-index:2;
+  opacity:0;
 }
 
 .flip-page::after {
-  content: "❧";
-  color: #a77b44;
-  font-size: 25px;
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%,-50%);
+  content:"❧";
+  color:#a77b44;
+  font-size:25px;
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
 }
 
 .loader.active .flip-page {
-  animation: pageFlip .85s ease-in-out infinite;
+  animation:pageFlip .85s ease-in-out infinite;
 }
 
 .loader.active .flip-page:nth-child(2) {
-  animation-delay: .28s;
+  animation-delay:.28s;
 }
+
 .loader.active .flip-page:nth-child(3) {
-  animation-delay: .56s;
+  animation-delay:.56s;
 }
 
 @keyframes pageFlip {
-  0% { transform: rotateY(0); opacity: 0; }
-  15% { opacity: 1; }
-  90% { opacity: 1; }
-  100% { transform: rotateY(-180deg); opacity: 0; }
+  0% {transform:rotateY(0);opacity:0}
+  15% {opacity:1}
+  90% {opacity:1}
+  100% {transform:rotateY(-180deg);opacity:0}
 }
 
 .loading-text {
-  color: #f3d69c;
-  font-family: "Amiri", serif;
-  font-size: 22px;
+  color:#f3d69c;
+  font-family:"Amiri",serif;
+  font-size:22px;
 }
 
 .loading-sub {
-  color: #ddc6ac;
-  font-size: 12px;
-  margin-top: 7px;
+  color:#ddc6ac;
+  font-size:12px;
+  margin-top:7px;
 }
 
-/* نتیجه فال */
+/* صفحه نتیجه */
 
 .result {
-  display: none;
-  padding: 5px 0 35px;
+  display:none;
+  padding:5px 0 35px;
 }
 
 .result.show {
-  display: block;
-  animation: reveal .8s ease;
+  display:block;
+  animation:reveal .8s ease;
 }
 
 @keyframes reveal {
-  from { opacity: 0; transform: translateY(20px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {opacity:0;transform:translateY(20px)}
+  to {opacity:1;transform:translateY(0)}
 }
 
 .paper {
-  color: var(--ink);
+  color:var(--ink);
   background:
-    radial-gradient(ellipse at top, #fffdf4, transparent 70%),
+    radial-gradient(ellipse at top,#fffdf4,transparent 70%),
     var(--paper);
-  border: 5px double var(--gold);
-  border-radius: 15px;
-  padding: clamp(18px, 5vw, 35px);
-  box-shadow: 0 15px 35px #18070b66;
-  position: relative;
-  overflow: hidden;
+  border:5px double var(--gold);
+  border-radius:15px;
+  padding:clamp(18px,5vw,35px);
+  box-shadow:0 15px 35px #18070b66;
+  position:relative;
+  overflow:hidden;
 }
 
 .paper::before {
-  content: "❧";
-  position: absolute;
-  top: 5px;
-  right: 12px;
-  color: #c49a5b;
-  font-size: 32px;
-  opacity: .5;
+  content:"❧";
+  position:absolute;
+  top:5px;
+  right:12px;
+  color:#c49a5b;
+  font-size:32px;
+  opacity:.5;
 }
 
 .paper h2 {
-  text-align: center;
-  color: var(--wine);
-  font-family: "Amiri", serif;
-  font-size: 29px;
-  margin: 5px 0 15px;
+  text-align:center;
+  color:var(--wine);
+  font-family:"Amiri",serif;
+  font-size:29px;
+  margin:5px 0 15px;
 }
 
 .poem {
-  white-space: pre-wrap;
-  font-family: "Amiri", serif;
-  font-size: clamp(18px, 4.5vw, 23px);
-  line-height: 2.25;
-  text-align: center;
-  color: #4b2530;
-  padding: 20px 8px;
-  border-top: 1px solid #d7b77e;
-  border-bottom: 1px solid #d7b77e;
+  white-space:pre-wrap;
+  overflow-wrap:anywhere;
+  font-family:"Amiri",serif;
+  font-size:clamp(18px,4.5vw,23px);
+  line-height:2.25;
+  text-align:center;
+  color:#4b2530;
+  padding:20px 8px;
+  border-top:1px solid #d7b77e;
+  border-bottom:1px solid #d7b77e;
 }
 
 .interpretation {
-  margin-top: 18px;
-  padding: 16px 18px;
-  text-align: right;
-  background: #f5eddd;
-  border-right: 4px solid var(--gold);
-  border-radius: 9px;
-  line-height: 2.2;
-  font-size: 14px;
+  margin-top:18px;
+  padding:16px 18px;
+  text-align:right;
+  background:#f5eddd;
+  border-right:4px solid var(--gold);
+  border-radius:9px;
+  line-height:2.2;
+  font-size:14px;
 }
 
 .interpretation h3 {
-  margin: 0 0 8px;
-  color: var(--wine);
-  font-family: "Amiri", serif;
-  font-size: 21px;
+  margin:0 0 8px;
+  color:var(--wine);
+  font-family:"Amiri",serif;
+  font-size:21px;
 }
 
 .interpretation p {
-  margin: 0;
+  margin:0;
 }
 
 .main-bayt {
-  font-family: "Amiri", serif;
-  font-size: 23px;
-  line-height: 2.3;
-  text-align: center;
-  color: #7b2635;
-  background: #f7e9cb;
-  border: 1px solid #c79b52;
-  border-radius: 12px;
-  padding: 16px;
+  font-family:"Amiri",serif;
+  font-size:23px;
+  line-height:2.3;
+  text-align:center;
+  color:#7b2635;
+  background:#f7e9cb;
+  border:1px solid #c79b52;
+  border-radius:12px;
+  padding:16px;
 }
 
 .actions {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 9px;
-  margin-top: 22px;
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:9px;
+  margin-top:22px;
 }
 
 .secondary {
-  background: var(--wine);
-  color: #fff1d5;
-  border: 1px solid #b98d50;
-  border-radius: 30px;
-  padding: 10px 17px;
-  font-family: inherit;
-  cursor: pointer;
-  font-size: 12px;
+  background:var(--wine);
+  color:#fff1d5;
+  border:1px solid #b98d50;
+  border-radius:30px;
+  padding:10px 17px;
+  font-family:inherit;
+  cursor:pointer;
+  font-size:12px;
 }
 
 .secondary:hover {
-  background: #8b3445;
+  background:#8b3445;
 }
 
 .error-message {
-  display: none;
-  color: #fff1d5;
-  background: #8d3040;
-  padding: 12px;
-  border-radius: 9px;
-  margin: 10px auto;
-  text-align: center;
-  font-size: 13px;
-  line-height: 2;
+  display:none;
+  color:#fff1d5;
+  background:#8d3040;
+  padding:12px;
+  border-radius:9px;
+  margin:10px auto;
+  text-align:center;
+  font-size:13px;
+  line-height:2;
 }
 
 footer {
-  text-align: center;
-  padding: 22px 10px 30px;
-  border-top: 1px solid #d2a45d55;
-  color: #e8d2b3;
-  font-size: 12px;
-  line-height: 2.2;
+  text-align:center;
+  padding:22px 10px 30px;
+  border-top:1px solid #d2a45d55;
+  color:#e8d2b3;
+  font-size:12px;
+  line-height:2.2;
 }
 
 .footer-title {
-  color: #f0d49c;
-  font-weight: 700;
-  font-size: 14px;
-  margin-bottom: 8px;
+  color:#f0d49c;
+  font-weight:700;
+  font-size:14px;
+  margin-bottom:8px;
 }
 
 .socials {
-  display: flex;
-  justify-content: center;
-  gap: 17px;
-  flex-wrap: wrap;
-  margin: 8px 0;
+  display:flex;
+  justify-content:center;
+  gap:17px;
+  flex-wrap:wrap;
+  margin:8px 0;
 }
 
 .socials a {
-  color: #f0d49c;
-  text-decoration: none;
+  color:#f0d49c;
+  text-decoration:none;
 }
 
 @media(max-width:480px) {
   .yalda-scene {
-    transform: scale(.94);
-    transform-origin: center bottom;
-    margin-top: -5px;
-    margin-bottom: 4px;
+    height:285px;
+  }
+
+  .square-table {
+    width:245px;
+    height:145px;
+  }
+
+  .book {
+    bottom:108px;
   }
 
   .pomegranate {
-    right: calc(50% - 165px);
+    right:calc(50% - 165px);
   }
 
   .tea {
-    left: calc(50% - 165px);
-  }
-
-  .korsi {
-    width: 250px;
-  }
-
-  .korsi-top,
-  .korsi-cloth {
-    width: 275px;
+    left:calc(50% - 165px);
   }
 
   .paper {
-    padding: 17px 13px;
+    padding:17px 13px;
   }
 }
 </style>
@@ -652,17 +666,19 @@ footer {
   <div class="header-mark">✦ ❧ ✦</div>
   <h1>فال حافظ</h1>
   <div class="gold-line"></div>
-  <p>به نیت روشنایی دل و امید به فردا</p>
+  <p>شب شعر و روشنایی دل</p>
 </header>
 
 <div class="intro">
-  نیتی در دل کن، لحظه‌ای آرام بگیر و به رسم دیرین ایرانیان،
-  دیوان حافظ را به نیت خود بگشا...
+  به نام خداوند جان و خرد
+  <br>
+  نیتی در دل بسپار و با غزل‌های خواجه شیراز همراه شو.
 </div>
 
-<!-- فضای یلدایی -->
+<!-- صحنه یلدایی و کرسی -->
 
 <div class="yalda-scene">
+
   <div class="wall-glow"></div>
 
   <div class="window">
@@ -672,53 +688,71 @@ footer {
     <span class="star three">✦</span>
   </div>
 
-  <div class="tea">🍵</div>
-  <div class="tea-steam">〰</div>
-  <div class="pomegranate">🍎</div>
-
-  <div class="korsi-area">
-    <div class="korsi">
-      <div class="korsi-top"></div>
-      <div class="korsi-cloth"></div>
-      <div class="korsi-leg left"></div>
-      <div class="korsi-leg right"></div>
+  <div class="square-table">
+    <div class="table-wood"></div>
+    <div class="quilt-top">
+      <span>✦　❧　✦　❧　✦</span>
     </div>
+    <div class="quilt-front"></div>
+    <div class="quilt-side"></div>
+
+    <div class="table-leg leg-one"></div>
+    <div class="table-leg leg-two"></div>
+    <div class="table-leg leg-three"></div>
+    <div class="table-leg leg-four"></div>
   </div>
 
   <div class="book">
     <div class="book-pages"></div>
     <div class="book-cover">دیوان حافظ</div>
   </div>
+
+  <div class="tea">🍵</div>
+  <div class="tea-steam">〰</div>
+  <div class="pomegranate">🍎</div>
+
 </div>
 
 <div class="start-area">
   <button class="fal-button" id="falButton" onclick="getFal()">
-    ✨ نیت کردم؛ فال مرا بگیر
+    ✨ نیت کردم؛ دیوان را بگشا
   </button>
-  <div class="small-note">چند لحظه صبر کن تا دیوان حافظ گشوده شود...</div>
+
+  <div class="small-note">
+    چند لحظه فرصت بده؛ دیوان با آرامش گشوده می‌شود.
+  </div>
 </div>
 
 <div class="error-message" id="errorMessage"></div>
 
-<!-- صفحه ورق خوردن -->
+<!-- انیمیشن ورق زدن دیوان -->
 
 <div class="loader" id="loader">
+
   <div class="flip-book">
     <div class="base"></div>
     <div class="flip-page"></div>
     <div class="flip-page"></div>
     <div class="flip-page"></div>
   </div>
-  <div class="loading-text">دیوان حافظ گشوده می‌شود...</div>
-  <div class="loading-sub">به نیت تو، با عشق و امید</div>
+
+  <div class="loading-text">
+    دیوان حافظ گشوده می‌شود...
+  </div>
+
+  <div class="loading-sub">
+    به نیت تو، با عشق و امید
+  </div>
+
 </div>
 
-<!-- نتیجه -->
+<!-- نتیجه فال -->
 
 <section class="result" id="result">
+
   <div class="paper">
 
-    <h2>✧ غزل کامل حافظ ✧</h2>
+    <h2>✧ غزل امروز تو ✧</h2>
 
     <div class="poem" id="poem"></div>
 
@@ -759,9 +793,11 @@ footer {
     </div>
 
   </div>
+
 </section>
 
 <footer>
+
   <div class="footer-title">
     جامعه اسلامی دانشجویان دانشگاه شهرکرد
   </div>
@@ -775,30 +811,33 @@ footer {
   </div>
 
   <div>✦ شب یلدا، شب مهر و روشنایی ✦</div>
+
 </footer>
 
 </div>
 
 <script>
+
 let currentFal = "";
 let isLoading = false;
 
-/* دریافت غزل */
+/* دریافت شعر از گنجور */
 
 async function fetchPoem() {
+
   const response = await fetch(
     "https://api.ganjoor.net/api/ganjoor/poem/random?poetId=7",
     {
-      method: "GET",
-      headers: {
-        "Accept": "application/json"
+      method:"GET",
+      headers:{
+        "Accept":"application/json"
       },
-      cache: "no-store"
+      cache:"no-store"
     }
   );
 
   if (!response.ok) {
-    throw new Error("دریافت شعر با مشکل روبه‌رو شد.");
+    throw new Error("خطا در دریافت شعر");
   }
 
   const data = await response.json();
@@ -806,15 +845,16 @@ async function fetchPoem() {
   const poem = extractPoem(data);
 
   if (!poem || poem.length < 30) {
-    throw new Error("متن کامل غزل از سرویس دریافت نشد.");
+    throw new Error("متن کامل غزل دریافت نشد");
   }
 
   return poem;
 }
 
-/* استخراج تمام بیت‌ها از پاسخ سرویس */
+/* استخراج ابیات غزل */
 
 function extractPoem(data) {
+
   if (!data) return "";
 
   if (typeof data === "string") {
@@ -829,28 +869,39 @@ function extractPoem(data) {
   ];
 
   for (const verses of candidates) {
+
     if (Array.isArray(verses) && verses.length) {
+
       const lines = verses.map(v => {
-        if (typeof v === "string") return v.trim();
+
+        if (typeof v === "string") {
+          return v.trim();
+        }
 
         if (v && typeof v === "object") {
-          if (v.text) return String(v.text).trim();
+
+          if (v.text) {
+            return String(v.text).trim();
+          }
 
           const first = v.m1 || v.firstVerse || "";
           const second = v.m2 || v.secondVerse || "";
 
-          return [first, second]
+          return [first,second]
             .filter(Boolean)
             .join("    ");
         }
 
         return "";
+
       }).filter(Boolean);
 
       if (lines.length) {
         return lines.join("\n");
       }
+
     }
+
   }
 
   if (typeof data.text === "string") {
@@ -867,17 +918,17 @@ function extractPoem(data) {
 /* انتخاب بیت اصلی */
 
 function chooseMainBayt(poem) {
-  const lines = poem.split("\n").filter(x => x.trim());
+
+  const lines = poem
+    .split("\n")
+    .filter(line => line.trim());
 
   if (!lines.length) return "";
 
-  // انتخاب یک بیت از میان ابیات غزل
-  const index = Math.min(2, lines.length - 1);
-
-  return lines[index];
+  return lines[Math.min(2,lines.length-1)];
 }
 
-/* تعبیرهای مختلف */
+/* تعبیر فال */
 
 function getInterpretation(poem) {
 
@@ -887,32 +938,34 @@ function getInterpretation(poem) {
     "این غزل دعوتی به امید، شناخت بهتر شرایط و حرکت آگاهانه است. برای رسیدن به خواسته‌هایت، نیت روشن را با تلاش و تصمیم سنجیده همراه کن. در مسیر زندگی، گاهی صبر و گاهی شجاعت برای آغاز دوباره لازم است.";
 
   if (/صبر|شکیب|انتظار|غم|فراق|هجر|درد/.test(p)) {
+
     meaning =
       "مضمون غزل بر صبر و پایداری در برابر دشواری‌ها تأکید دارد. اگر در مسیر خواسته‌ات با تأخیر یا مانعی روبه‌رو شده‌ای، ناامید نشو. شرایط همیشه ثابت نمی‌ماند؛ با آرامش و دوراندیشی مسیرت را ادامه بده.";
-  }
 
-  else if (/بهار|صبح|سحر|گل|نسیم|امید|شکوفه/.test(p)) {
+  } else if (/بهار|صبح|سحر|گل|نسیم|امید|شکوفه/.test(p)) {
+
     meaning =
       "در این غزل نشانه‌هایی از تازگی، روشنایی و گشایش دیده می‌شود. می‌توان آن را دعوتی به شروعی تازه دانست. فرصت‌های جدید را جدی بگیر و با امید و تلاش برای ساختن روزهای بهتر قدم بردار.";
-  }
 
-  else if (/عشق|یار|معشوق|دلدار|وصال|دیدار/.test(p)) {
+  } else if (/عشق|یار|معشوق|دلدار|وصال|دیدار/.test(p)) {
+
     meaning =
       "محور غزل عشق، دلبستگی و اشتیاق است. این فال می‌تواند یادآور اهمیت صداقت، وفاداری و شناخت متقابل باشد. در مسیر خواسته‌هایت، احساس را با خرد همراه کن و ارزش خود را فراموش نکن.";
-  }
 
-  else if (/رند|میخانه|خرابات|زاهد|ریا|توبه/.test(p)) {
+  } else if (/رند|میخانه|خرابات|زاهد|ریا|توبه/.test(p)) {
+
     meaning =
       "این غزل به دوری از ظاهرگرایی و توجه به حقیقت درونی اشاره دارد. حافظ انسان را به صداقت، آزادگی و رهایی از قضاوت‌های سطحی دعوت می‌کند. در تصمیم‌های مهم، به حقیقت و وجدان خود توجه کن.";
+
   }
 
   const loveMeaning =
     /یار|عشق|معشوق|دلدار|وصال|دیدار|هجر|فراق/.test(p)
-      ? "در زمینه عاطفی، غزل از اهمیت مهر، صداقت و شناخت متقابل سخن می‌گوید. اگر چشم‌انتظار پیوند یا دیداری هستی، امید را حفظ کن؛ اما احساس را با واقع‌بینی همراه ساز. رابطه سالم با احترام و اعتماد ساخته می‌شود."
-      : "در روابط عاطفی، به احترام، گفت‌وگوی صادقانه و ارزش خودت توجه کن. برای شناخت یک رابطه، به رفتارهای واقعی بیشتر از حدس و انتظار تکیه داشته باش. مهربانی را با حفظ عزت نفس همراه کن.";
+    ? "در زمینه عاطفی، غزل از اهمیت مهر، صداقت و شناخت متقابل سخن می‌گوید. اگر چشم‌انتظار پیوند یا دیداری هستی، امید را حفظ کن؛ اما احساس را با واقع‌بینی همراه ساز. رابطه سالم با احترام و اعتماد ساخته می‌شود."
+    : "در روابط عاطفی، به احترام، گفت‌وگوی صادقانه و ارزش خودت توجه کن. برای شناخت یک رابطه، به رفتارهای واقعی بیشتر از حدس و انتظار تکیه داشته باش. مهربانی را با حفظ عزت نفس همراه کن.";
 
   const spiritualMeaning =
-    "از نگاه معنوی، شعر حافظ می‌تواند انسان را به رهایی از غرور، دوری از ریا، پاکی نیت و اعتماد به خداوند دعوت کند. آرامش درونی زمانی بیشتر می‌شود که میان خواسته دل و مسئولیت‌های زندگی تعادل برقرار کنی. ظاهر امور همیشه تمام حقیقت نیست.";
+    "از نگاه معنوی، شعر حافظ می‌تواند انسان را به رهایی از غرور، دوری از ریا، پاکی نیت و اعتماد به خداوند دعوت کند. آرامش درونی زمانی بیشتر می‌شود که میان خواسته دل و مسئولیت‌های زندگی تعادل برقرار کنی.";
 
   const futureMeaning =
     "در مورد آینده، این غزل را می‌توان یادآور امکان تغییر و گشایش دانست؛ اما هیچ فالی آینده را به‌طور قطعی پیش‌بینی نمی‌کند. برای نزدیک شدن به آرزوهایت، فرصت‌ها را بشناس، از تجربه‌های گذشته درس بگیر و قدم‌های عملی بردار.";
@@ -921,26 +974,28 @@ function getInterpretation(poem) {
     "پیام حافظ: امیدت را از دست نده، از شتاب‌زدگی دوری کن و برای رسیدن به خواسته‌هایت با خرد، صبر و توکل قدم بردار. به جای نگرانی بیش از اندازه درباره فردا، امروز را درست و آگاهانه بساز.";
 
   return {
-    mainBayt: chooseMainBayt(poem),
+    mainBayt:chooseMainBayt(poem),
     meaning,
     loveMeaning,
     spiritualMeaning,
     futureMeaning,
     advice
   };
+
 }
 
 /* شروع انیمیشن */
 
 function startAnimation() {
+
   const loader = document.getElementById("loader");
 
   loader.classList.remove("active");
 
-  // بازنشانی انیمیشن برای اجرای درست در هر بار
   void loader.offsetWidth;
 
   loader.classList.add("active");
+
 }
 
 /* گرفتن فال */
@@ -957,6 +1012,7 @@ async function getFal() {
   const errorBox = document.getElementById("errorMessage");
 
   button.disabled = true;
+
   errorBox.style.display = "none";
   result.classList.remove("show");
 
@@ -970,7 +1026,15 @@ async function getFal() {
 
     const elapsed = Date.now() - startTime;
 
-    // حداقل زمان نمایش ورق خوردن دیوان
-    const remaining = Math.max(0, 5800 - elapsed);
+    const remaining = Math.max(0,5800-elapsed);
 
-    await new Promise(resolve => setTimeout(resolve, remaining
+    await new Promise(resolve => setTimeout(resolve,remaining));
+
+    const interpretation = getInterpretation(poem);
+
+    document.getElementById("poem").textContent = poem;
+
+    document.getElementById("mainBayt").textContent =
+      interpretation.mainBayt;
+
+    document.getElementById("meaning").textCo
